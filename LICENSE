@@ -1,0 +1,25 @@
+开源非商用署名许可协议 (Open-Source Non-Commercial Attribution License)
+参考并适用 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) 核心条款
+
+Copyright (c) 2026 Original Author (https://sns.oddba.cn/users/1BggjYlt449)
+
+一、授权范围 (Permissions)
+1. 本项目代码、工具脚本、Shader 及移植工作流以开源形式公开发布，允许任何个人免费下载、学习、研究与使用。
+2. 允许基于本项目源码与脚本进行二次修改、适配其他角色模型或衍生开发。
+
+二、强制限制与义务 (Conditions & Restrictions)
+1. 严禁商用 (Non-Commercial)：
+   禁止将本项目及其任何修改版、打包产物（包括但不限于 DLL 插件、AssetBundle 模型包、整合包）用于任何商业用途，包括但不限于：直接售卖、倒卖、付费群门槛、付费代移植/付费定制打包、或捆绑任何盈利性分发。
+2. 保留原始出处与署名 (Attribution)：
+   任何二次分发、修改或基于本项目制作的衍生作品，必须在显眼位置保留原作者发布页与原始出处链接：
+   https://sns.oddba.cn/users/1BggjYlt449
+3. 相同方式共享 (ShareAlike)：
+   若对本项目源码或工具链进行修改并对外发布，修改后的源码同样必须以开源、非商用且保留本许可声明的方式发布。
+
+三、第三方版权与致谢声明 (Third-Party Credits & Disclaimers)
+1. 角色模型版权声明：
+   本项目中包含的试验性角色模型「卡萝 (Kuro)」来自模之屋《少女前线2：追放》官方开源模型（GirlsFrontline KuroSSR0101.pmx），角色及原始美术资产版权归属《少女前线2：追放》（散爆网络 / Sunborn）所有。
+2. 接口与前置致谢：
+   本项目将移植模型挂载进《逃离塔科夫》(SPT) 游戏的接口规范参考了 Rgirl（Rgirl-AS），在此向 Rgirl 原作者及开源社区致谢。
+3. 免责声明：
+   本项目按“现状”(AS IS) 提供，不附带任何明示或暗示的担保。使用本工具或 Mod 所产生的游戏存档、客户端稳定性及合规风险由使用者自行承担。

@@ -1,0 +1,58 @@
+[
+  {
+    "type": "top",
+    "suiteId": "692d7500e1f2a3b4c5d68001",
+    "outfitId": "692d7500e1f2a3b4c5d68002",
+    "topId": "692d7500e1f2a3b4c5d68003",
+    "handsId": "692d7500e1f2a3b4c5d68004",
+    "topBundlePath": "kuro_full_dual_40743_upper.bundle",
+    "handsBundlePath": "kuro_dress_fps_exact_hand.bundle",
+    "side": [
+      "Usec",
+      "Bear"
+    ],
+    "locales": {
+      "ch": {
+        "name": "卡萝-完整版(双骨骼原比例)",
+        "description": "卡萝完整服装上装含外套 + fps_exact 第一人称手臂"
+      },
+      "en": {
+        "name": "Kuro Full (Dual-Rig)",
+        "description": "Kuro Full Upper + fps_exact FPS hands"
+      }
+    },
+    "traderId": "5ac3b934156ae10c4430e83c",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 1
+  },
+  {
+    "type": "bottom",
+    "suiteId": "692d7500e1f2a3b4c5d68005",
+    "outfitId": "692d7500e1f2a3b4c5d68006",
+    "bottomId": "692d7500e1f2a3b4c5d68007",
+    "bottomBundlePath": "kuro_full_dual_40743_lower.bundle",
+    "side": [
+      "Usec",
+      "Bear"
+    ],
+    "locales": {
+      "ch": {
+        "name": "卡萝-完整版(双骨骼原比例)",
+        "description": "卡萝完整服装下装含裙摆"
+      },
+      "en": {
+        "name": "Kuro Full (Dual-Rig)",
+        "description": "Kuro Full Lower with skirt"
+      }
+    },
+    "traderId": "5ac3b934156ae10c4430e83c",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 1
+  }
+]

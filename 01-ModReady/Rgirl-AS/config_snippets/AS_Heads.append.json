@@ -1,0 +1,14 @@
+{
+  "692d7500e1f2a3b4c5d68008": {
+    "locales": {
+      "ch": "卡萝-完整版(双骨骼原比例)",
+      "en": "Kuro Full (Dual-Rig)"
+    },
+    "path": "heads/kuro_full_dual_40743_head.bundle",
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "addHeadToPlayer": true
+  }
+}

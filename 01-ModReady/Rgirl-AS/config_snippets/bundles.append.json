@@ -1,0 +1,18 @@
+[
+  {
+    "key": "heads/kuro_full_dual_40743_head.bundle",
+    "dependencyKeys": []
+  },
+  {
+    "key": "kuro_full_dual_40743_upper.bundle",
+    "dependencyKeys": []
+  },
+  {
+    "key": "kuro_full_dual_40743_lower.bundle",
+    "dependencyKeys": []
+  },
+  {
+    "key": "kuro_dress_fps_exact_hand.bundle",
+    "dependencyKeys": []
+  }
+]
