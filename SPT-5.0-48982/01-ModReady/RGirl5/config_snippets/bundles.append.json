@@ -1,0 +1,8 @@
+{
+  "manifest": [
+    { "key": "heads/kuro_full_dual_48982_head.bundle", "dependencyKeys": [] },
+    { "key": "kuro_full_dual_48982_upper.bundle", "dependencyKeys": [] },
+    { "key": "kuro_full_dual_48982_lower.bundle", "dependencyKeys": [] },
+    { "key": "kuro_dress_fps_exact_48982_hand.bundle", "dependencyKeys": [] }
+  ]
+}

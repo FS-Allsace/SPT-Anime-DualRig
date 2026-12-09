@@ -1,0 +1,56 @@
+{
+  "rigs": {
+    "kuro_full_dual": {
+      "rigScale": 0.982,
+      "groundOffsetCm": 5,
+      "shoulderWidthCm": 0.735,
+      "shoulderHeightCm": 1.716,
+      "shoulderForwardCm": 0,
+      "clavicleSlopeDeg": 0,
+      "handIK": 1,
+      "clavicle": 0.35,
+      "elbowBias": 0.04,
+      "chestAnchor": 0.75,
+      "torsoForwardBias": -0.01,
+      "armStretchMax": 0.044,
+      "autoGrip": 1,
+      "autoCurl": 14,
+      "useBodyCalibrationAxes": true,
+      "fingers": true
+    }
+  },
+  "grips": {
+    "kuro_full_dual|fam:LongGun:nofg|stand": {
+      "supX": -2.533,
+      "supY": 1.95,
+      "supZ": -2.368,
+      "supRX": 0,
+      "supRY": 0,
+      "supRZ": 0,
+      "priX": 0.931,
+      "priY": -0.899,
+      "priZ": -4.13,
+      "priRX": 1.488,
+      "priRY": -6.183,
+      "priRZ": -4.328,
+      "curlL": 0,
+      "curlR": 0
+    },
+    "kuro_full_dual|fam:LongGun:fg|stand": {
+      "supX": 2.781,
+      "supY": 0.34,
+      "supZ": 3.623,
+      "supRX": 0,
+      "supRY": 0,
+      "supRZ": 0,
+      "priX": -1.604,
+      "priY": 0.754,
+      "priZ": 2.946,
+      "priRX": 0,
+      "priRY": 0,
+      "priRZ": 0,
+      "curlL": 0,
+      "curlR": 0
+    }
+  }
+}
